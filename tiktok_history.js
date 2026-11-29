@@ -97803,7 +97803,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-11-29 13:06",
+      "scraped_at": "2026-11-29 14:06",
       "summary": {
         "spend": 0,
         "revenue": 0,
