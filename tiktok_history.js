@@ -97504,7 +97504,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-11-30 01:05",
+      "scraped_at": "2026-11-30 01:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -97650,7 +97650,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-11-30 00:39",
+      "scraped_at": "2026-11-30 01:40",
       "summary": {
         "spend": 751248,
         "revenue": 449246,
@@ -98002,7 +98002,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-11-30 00:37",
+      "scraped_at": "2026-11-30 01:38",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -98148,9 +98148,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-11-30 00:41",
+      "scraped_at": "2026-11-30 01:42",
       "summary": {
-        "spend": 37983,
+        "spend": 71884,
         "revenue": 0,
         "roas": 0.0
       },
@@ -98159,8 +98159,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_047(구매30)",
           "status": "active",
           "budget": 200000,
-          "cpa": 3236,
-          "spend": 3236,
+          "cpa": 8312,
+          "spend": 8312,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98174,8 +98174,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_046",
           "status": "active",
           "budget": 200000,
-          "cpa": 28346,
-          "spend": 28346,
+          "cpa": 47483,
+          "spend": 47483,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98189,8 +98189,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_045",
           "status": "active",
           "budget": 200000,
-          "cpa": 38,
-          "spend": 38,
+          "cpa": 2706,
+          "spend": 2706,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98234,8 +98234,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_034(T)",
           "status": "active",
           "budget": 260000,
-          "cpa": 6363,
-          "spend": 6363,
+          "cpa": 13383,
+          "spend": 13383,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
