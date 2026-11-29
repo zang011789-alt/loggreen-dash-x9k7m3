@@ -97504,7 +97504,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-11-30 03:36",
+      "scraped_at": "2026-11-30 04:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -97650,7 +97650,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-11-30 03:40",
+      "scraped_at": "2026-11-30 04:09",
       "summary": {
         "spend": 751248,
         "revenue": 449246,
@@ -98002,7 +98002,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-11-30 03:38",
+      "scraped_at": "2026-11-30 04:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -98148,9 +98148,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-11-30 03:42",
+      "scraped_at": "2026-11-30 04:11",
       "summary": {
-        "spend": 103071,
+        "spend": 108222,
         "revenue": 0,
         "roas": 0.0
       },
@@ -98159,8 +98159,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_047(구매30)",
           "status": "active",
           "budget": 200000,
-          "cpa": 16774,
-          "spend": 16774,
+          "cpa": 18372,
+          "spend": 18372,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98174,8 +98174,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_046",
           "status": "active",
           "budget": 200000,
-          "cpa": 52547,
-          "spend": 52547,
+          "cpa": 52727,
+          "spend": 52727,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98189,8 +98189,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_045",
           "status": "active",
           "budget": 200000,
-          "cpa": 9628,
-          "spend": 9628,
+          "cpa": 11195,
+          "spend": 11195,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -98234,8 +98234,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_034(T)",
           "status": "active",
           "budget": 260000,
-          "cpa": 24122,
-          "spend": 24122,
+          "cpa": 25928,
+          "spend": 25928,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
