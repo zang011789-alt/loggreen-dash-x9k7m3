@@ -96857,7 +96857,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-02 18:06",
+      "scraped_at": "2026-12-02 18:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -97003,7 +97003,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-02 18:09",
+      "scraped_at": "2026-12-02 18:39",
       "summary": {
         "spend": 881358,
         "revenue": 629027,
@@ -97324,7 +97324,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-02 18:08",
+      "scraped_at": "2026-12-02 18:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -97470,11 +97470,11 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-02 18:11",
+      "scraped_at": "2026-12-02 18:41",
       "summary": {
-        "spend": 472016,
-        "revenue": 137446,
-        "roas": 0.29
+        "spend": 482254,
+        "revenue": 147684,
+        "roas": 0.31
       },
       "campaigns": [
         {
@@ -97511,12 +97511,12 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_045",
           "status": "active",
           "budget": 200000,
-          "cpa": 137446,
-          "spend": 137446,
-          "revenue": 137446,
-          "roas": 137446.0,
-          "cpc": 2034,
-          "ctr": 2.034,
+          "cpa": 147684,
+          "spend": 147684,
+          "revenue": 147684,
+          "roas": 147684.0,
+          "cpc": 1893,
+          "ctr": 1.893,
           "clicks": 1,
           "impressions": 1,
           "cpm": 1,
