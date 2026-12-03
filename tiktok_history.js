@@ -96116,7 +96116,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-04 00:05",
+      "scraped_at": "2026-12-04 00:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -96262,7 +96262,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-04 00:09",
+      "scraped_at": "2026-12-04 00:40",
       "summary": {
         "spend": 400911,
         "revenue": 0,
@@ -96277,10 +96277,10 @@ window.TIKTOK_HISTORY = {
           "spend": 200680,
           "revenue": 0,
           "roas": 200680.0,
-          "cpc": 100340,
+          "cpc": 66893,
           "ctr": 0.0,
           "clicks": 774,
-          "impressions": 2,
+          "impressions": 3,
           "cpm": 1,
           "conversions": 1
         },
@@ -96646,7 +96646,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-04 00:07",
+      "scraped_at": "2026-12-04 00:38",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -96775,6 +96775,152 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_oe_spc_01",
+          "status": "paused",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        }
+      ],
+      "ads": []
+    },
+    "ridermune": {
+      "scraped_at": "2026-12-04 00:42",
+      "summary": {
+        "spend": 7941,
+        "revenue": 0,
+        "roas": 0.0
+      },
+      "campaigns": [
+        {
+          "name": "tk_kd_spc_048(25+구매30일)",
+          "status": "active",
+          "budget": 0,
+          "cpa": 1,
+          "spend": 4990,
+          "revenue": 0,
+          "roas": 4990.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_047(구매30)",
+          "status": "paused",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_046",
+          "status": "paused",
+          "budget": 360000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_045",
+          "status": "active",
+          "budget": 200000,
+          "cpa": 2951,
+          "spend": 2951,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_044(034동일)",
+          "status": "paused",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_043(ROAS목표)",
+          "status": "paused",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_034(T)",
+          "status": "paused",
+          "budget": 260000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_033(s_AI)",
+          "status": "paused",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_032",
           "status": "paused",
           "budget": 200000,
           "cpa": 0,
