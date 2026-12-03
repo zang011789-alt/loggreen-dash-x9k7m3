@@ -96116,7 +96116,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-04 04:05",
+      "scraped_at": "2026-12-04 04:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -96262,7 +96262,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-04 04:09",
+      "scraped_at": "2026-12-04 04:39",
       "summary": {
         "spend": 400911,
         "revenue": 0,
@@ -96662,7 +96662,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-04 04:07",
+      "scraped_at": "2026-12-04 04:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -96808,9 +96808,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-04 04:11",
+      "scraped_at": "2026-12-04 04:41",
       "summary": {
-        "spend": 37187,
+        "spend": 40304,
         "revenue": 0,
         "roas": 0.0
       },
@@ -96820,9 +96820,9 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 0,
           "cpa": 1,
-          "spend": 19948,
+          "spend": 21295,
           "revenue": 0,
-          "roas": 19948.0,
+          "roas": 21295.0,
           "cpc": 0,
           "ctr": 0.0,
           "clicks": 0,
@@ -96864,8 +96864,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_045",
           "status": "active",
           "budget": 200000,
-          "cpa": 17239,
-          "spend": 17239,
+          "cpa": 19009,
+          "spend": 19009,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
