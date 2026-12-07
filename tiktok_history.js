@@ -94728,7 +94728,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-08 00:05",
+      "scraped_at": "2026-12-08 00:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94874,7 +94874,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-08 00:08",
+      "scraped_at": "2026-12-08 00:38",
       "summary": {
         "spend": 400397,
         "revenue": 0,
@@ -95228,7 +95228,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-08 00:07",
+      "scraped_at": "2026-12-08 00:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95374,9 +95374,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-08 00:10",
+      "scraped_at": "2026-12-08 00:40",
       "summary": {
-        "spend": 259,
+        "spend": 2192,
         "revenue": 0,
         "roas": 0.0
       },
@@ -95385,8 +95385,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_048(25+구매30일)",
           "status": "active",
           "budget": 200000,
-          "cpa": 75,
-          "spend": 75,
+          "cpa": 362,
+          "spend": 362,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -95430,8 +95430,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_045",
           "status": "active",
           "budget": 200000,
-          "cpa": 184,
-          "spend": 184,
+          "cpa": 1830,
+          "spend": 1830,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
