@@ -59492,7 +59492,7 @@ window.OFFEGO_DAILY = {
    "aov": 76368,
    "refund": 115000
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261109_313_D_느와르_위스키_음주측정_AI(맛)",
@@ -59909,7 +59909,7 @@ window.OFFEGO_DAILY = {
    "aov": 68917,
    "refund": 299200
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -60315,7 +60315,7 @@ window.OFFEGO_DAILY = {
    "aov": 69519,
    "refund": 137400
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -60721,7 +60721,7 @@ window.OFFEGO_DAILY = {
    "aov": 65208,
    "refund": 361400
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -61155,7 +61155,7 @@ window.OFFEGO_DAILY = {
    "aov": 79076,
    "refund": 0
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -61523,7 +61523,7 @@ window.OFFEGO_DAILY = {
    "aov": 80961,
    "refund": 47300
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -61874,13 +61874,13 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 3763100,
-   "orders": 46,
-   "qty": 194,
-   "aov": 81807,
+   "sales": 3971200,
+   "orders": 47,
+   "qty": 204,
+   "aov": 84494,
    "refund": 0
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -62220,7 +62220,7 @@ window.OFFEGO_DAILY = {
    "aov": 77446,
    "refund": 133400
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -62615,7 +62615,7 @@ window.OFFEGO_DAILY = {
    "aov": 73375,
    "refund": 115000
   },
-  "updated": "2026-12-07 08:00",
+  "updated": "2026-12-08 08:00",
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
@@ -63314,13 +63314,13 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 4099600,
-   "orders": 60,
-   "qty": 236,
-   "aov": 68327,
+   "sales": 4168300,
+   "orders": 61,
+   "qty": 239,
+   "aov": 68333,
    "refund": 206600
   },
-  "updated": "2026-12-07 08:00"
+  "updated": "2026-12-08 08:00"
  },
  "2026-12-04": {
   "meta": {
@@ -63709,18 +63709,18 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 3769700,
-   "orders": 58,
-   "qty": 218,
-   "aov": 64995,
+   "sales": 3860300,
+   "orders": 59,
+   "qty": 223,
+   "aov": 65429,
    "refund": 523200
   },
-  "updated": "2026-12-07 08:00"
+  "updated": "2026-12-08 08:00"
  },
  "2026-12-05": {
   "meta": {
-   "spend": 1370535,
-   "impr": 36761,
+   "spend": 1370789,
+   "impr": 36763,
    "reach": 23904,
    "clicks": 1601,
    "ctr": 4.21,
@@ -63732,7 +63732,7 @@ window.OFFEGO_DAILY = {
    "pur": 21,
    "rev": 1820500,
    "roas": 1.33,
-   "cpa": 65264
+   "cpa": 65276
   },
   "creatives": [
    {
@@ -63782,13 +63782,13 @@ window.OFFEGO_DAILY = {
    {
     "name": "069_261124_321_on_오프파는방법_T",
     "camp": "fb_OE_abo_04",
-    "spend": 137768,
-    "ctr": 7.16,
+    "spend": 138022,
+    "ctr": 7.15,
     "clicks": 374,
     "atc": 8,
     "pur": 2,
     "rev": 181200,
-    "roas": 1.32
+    "roas": 1.31
    },
    {
     "name": "070_261203_276_HH_수명역전_AN(금연)",
@@ -64126,21 +64126,21 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 3292600,
-   "orders": 47,
-   "qty": 199,
-   "aov": 70055,
+   "sales": 3339900,
+   "orders": 48,
+   "qty": 201,
+   "aov": 69581,
    "refund": 183200
   },
-  "updated": "2026-12-07 08:00"
+  "updated": "2026-12-08 08:00"
  },
  "2026-12-06": {
   "meta": {
-   "spend": 1552283,
-   "impr": 39899,
+   "spend": 1553922,
+   "impr": 39916,
    "reach": 26829,
-   "clicks": 2080,
-   "ctr": 4.87,
+   "clicks": 2085,
+   "ctr": 4.88,
    "cpc": 798,
    "atc": 71,
    "ic": 63,
@@ -64149,15 +64149,15 @@ window.OFFEGO_DAILY = {
    "pur": 22,
    "rev": 1713500,
    "roas": 1.1,
-   "cpa": 70558
+   "cpa": 70633
   },
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
     "camp": "fb_OE_cbo_06(asc)",
-    "spend": 382136,
-    "ctr": 3.58,
-    "clicks": 305,
+    "spend": 382281,
+    "ctr": 3.59,
+    "clicks": 306,
     "atc": 16,
     "pur": 6,
     "rev": 415700,
@@ -64166,20 +64166,20 @@ window.OFFEGO_DAILY = {
    {
     "name": "261109_313_D_느와르_위스키_음주측정_AI(맛)",
     "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 346346,
-    "ctr": 5.57,
-    "clicks": 622,
+    "spend": 347151,
+    "ctr": 5.58,
+    "clicks": 623,
     "atc": 18,
     "pur": 5,
     "rev": 365900,
-    "roas": 1.06
+    "roas": 1.05
    },
    {
     "name": "069_261124_321_on_오프파는방법_T",
     "camp": "fb_OE_abo_04",
-    "spend": 177114,
-    "ctr": 7.09,
-    "clicks": 548,
+    "spend": 177175,
+    "ctr": 7.1,
+    "clicks": 550,
     "atc": 5,
     "pur": 2,
     "rev": 158300,
@@ -64199,9 +64199,9 @@ window.OFFEGO_DAILY = {
    {
     "name": "261202_352_pdz_3종비교리뷰_T(비교)",
     "camp": "fb_OE_cbo_17(01-08)",
-    "spend": 131942,
+    "spend": 132067,
     "ctr": 5.11,
-    "clicks": 252,
+    "clicks": 253,
     "atc": 14,
     "pur": 3,
     "rev": 250900,
@@ -64210,18 +64210,18 @@ window.OFFEGO_DAILY = {
    {
     "name": "072_261203_261_D_사무실다큐_AI(안전성)",
     "camp": "fb_OE_abo_04",
-    "spend": 129682,
+    "spend": 130104,
     "ctr": 3.4,
     "clicks": 83,
     "atc": 8,
     "pur": 4,
     "rev": 318600,
-    "roas": 2.46
+    "roas": 2.45
    },
    {
     "name": "261106_323_on_느와르_신상기밀유출_T",
     "camp": "fb_OE_cbo_11(asc)",
-    "spend": 86899,
+    "spend": 86930,
     "ctr": 2.71,
     "clicks": 27,
     "atc": 1,
@@ -64232,7 +64232,7 @@ window.OFFEGO_DAILY = {
    {
     "name": "001_261204_350_ypd_한보루두달_T(가성비)",
     "camp": "fb_OE_cbo_11(asc)",
-    "spend": 43654,
+    "spend": 43658,
     "ctr": 1.82,
     "clicks": 20,
     "atc": 2,
@@ -64243,13 +64243,13 @@ window.OFFEGO_DAILY = {
    {
     "name": "261104_305_ypd_폐업인듯_T(가성비)",
     "camp": "fb_OE_cbo_06(asc)",
-    "spend": 18094,
-    "ctr": 5.73,
+    "spend": 18140,
+    "ctr": 5.7,
     "clicks": 11,
     "atc": 2,
     "pur": 1,
     "rev": 90600,
-    "roas": 5.01
+    "roas": 4.99
    },
    {
     "name": "261202_348_HH_안경인생_AI",
@@ -64494,104 +64494,192 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 3187100,
-   "orders": 46,
-   "qty": 177,
-   "aov": 69285,
+   "sales": 3370300,
+   "orders": 48,
+   "qty": 187,
+   "aov": 70215,
    "refund": 158300
   },
-  "updated": "2026-12-07 08:00"
+  "updated": "2026-12-08 08:00"
  },
  "2026-12-07": {
   "meta": {
-   "spend": 256956,
-   "impr": 7100,
-   "reach": 5983,
-   "clicks": 324,
-   "ctr": 4.61,
-   "cpc": 786,
-   "atc": 4,
-   "ic": 4,
-   "reg": 4,
-   "lpv": 261,
-   "pur": 1,
-   "rev": 47300,
-   "roas": 0.18,
-   "cpa": 256956
+   "spend": 1480106,
+   "impr": 43816,
+   "reach": 27283,
+   "clicks": 1954,
+   "ctr": 4.22,
+   "cpc": 800,
+   "atc": 67,
+   "ic": 56,
+   "reg": 39,
+   "lpv": 1443,
+   "pur": 28,
+   "rev": 2107612,
+   "roas": 1.42,
+   "cpa": 52861
   },
   "creatives": [
    {
     "name": "261119_332_HH_편의점계산기_AI(가성비)",
     "camp": "fb_OE_cbo_06(asc)",
-    "spend": 80216,
-    "ctr": 3.16,
-    "clicks": 59,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
+    "spend": 300070,
+    "ctr": 3.31,
+    "clicks": 250,
+    "atc": 14,
+    "pur": 1,
+    "rev": 90600,
+    "roas": 0.3
    },
    {
     "name": "261109_313_D_느와르_위스키_음주측정_AI(맛)",
     "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 61937,
-    "ctr": 4.82,
-    "clicks": 99,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
+    "spend": 278413,
+    "ctr": 4.79,
+    "clicks": 508,
+    "atc": 18,
+    "pur": 5,
+    "rev": 473712,
+    "roas": 1.7
+   },
+   {
+    "name": "001_261207_362_on_380구만구천_T(가성비)",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 178761,
+    "ctr": 3.0,
+    "clicks": 80,
+    "atc": 4,
+    "pur": 2,
+    "rev": 183200,
+    "roas": 1.02
    },
    {
     "name": "069_261124_321_on_오프파는방법_T",
     "camp": "fb_OE_abo_04",
-    "spend": 30063,
-    "ctr": 6.78,
-    "clicks": 94,
-    "atc": 2,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
+    "spend": 130285,
+    "ctr": 6.33,
+    "clicks": 470,
+    "atc": 8,
+    "pur": 4,
+    "rev": 122500,
+    "roas": 0.94
    },
    {
-    "name": "261106_323_on_느와르_신상기밀유출_T",
+    "name": "001_261207_364_on_사무실태우는시간_T(가성비)",
     "camp": "fb_OE_cbo_11(asc)",
-    "spend": 24806,
-    "ctr": 4.27,
-    "clicks": 12,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
-   },
-   {
-    "name": "001_261204_347_qt_착할필요_T",
-    "camp": "fb_OE_cbo_11(asc)",
-    "spend": 23363,
-    "ctr": 3.81,
-    "clicks": 12,
-    "atc": 2,
+    "spend": 110242,
+    "ctr": 1.53,
+    "clicks": 26,
+    "atc": 1,
     "pur": 1,
-    "rev": 47300,
-    "roas": 2.02
-   },
-   {
-    "name": "072_261203_261_D_사무실다큐_AI(안전성)",
-    "camp": "fb_OE_abo_04",
-    "spend": 18935,
-    "ctr": 1.4,
-    "clicks": 6,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
+    "rev": 92600,
+    "roas": 0.84
    },
    {
     "name": "261202_352_pdz_3종비교리뷰_T(비교)",
     "camp": "fb_OE_cbo_17(01-08)",
-    "spend": 4442,
-    "ctr": 7.26,
-    "clicks": 15,
+    "spend": 82090,
+    "ctr": 5.7,
+    "clicks": 300,
+    "atc": 3,
+    "pur": 4,
+    "rev": 299700,
+    "roas": 3.65
+   },
+   {
+    "name": "072_261203_261_D_사무실다큐_AI(안전성)",
+    "camp": "fb_OE_abo_04",
+    "spend": 80708,
+    "ctr": 2.48,
+    "clicks": 44,
+    "atc": 6,
+    "pur": 2,
+    "rev": 183200,
+    "roas": 2.27
+   },
+   {
+    "name": "260813_177_pdz_사무실피는_직장인_A",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 80040,
+    "ctr": 1.76,
+    "clicks": 20,
+    "atc": 1,
+    "pur": 1,
+    "rev": 68700,
+    "roas": 0.86
+   },
+   {
+    "name": "261106_323_on_느와르_신상기밀유출_T",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 51395,
+    "ctr": 3.25,
+    "clicks": 22,
+    "atc": 3,
+    "pur": 1,
+    "rev": 92600,
+    "roas": 1.8
+   },
+   {
+    "name": "001_261204_347_qt_착할필요_T",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 38722,
+    "ctr": 2.45,
+    "clicks": 16,
+    "atc": 2,
+    "pur": 1,
+    "rev": 47300,
+    "roas": 1.22
+   },
+   {
+    "name": "260813_178_pdz_딱이것만_할머니_A",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 26557,
+    "ctr": 3.59,
+    "clicks": 22,
+    "atc": 6,
+    "pur": 2,
+    "rev": 158300,
+    "roas": 5.96
+   },
+   {
+    "name": "260813_125_nsw_셔틀기사_AN",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 21944,
+    "ctr": 1.85,
+    "clicks": 14,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_167_on_그지경_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 13776,
+    "ctr": 3.69,
+    "clicks": 20,
+    "atc": 0,
+    "pur": 1,
+    "rev": 90600,
+    "roas": 6.58
+   },
+   {
+    "name": "260813_169_pdz_유니콘_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 12163,
+    "ctr": 5.14,
+    "clicks": 31,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_on_미국팝콘공장Ⅱ_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 11857,
+    "ctr": 2.29,
+    "clicks": 9,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64600,9 +64688,9 @@ window.OFFEGO_DAILY = {
    {
     "name": "261104_305_ypd_폐업인듯_T(가성비)",
     "camp": "fb_OE_cbo_06(asc)",
-    "spend": 3388,
-    "ctr": 0.0,
-    "clicks": 0,
+    "spend": 11169,
+    "ctr": 0.68,
+    "clicks": 1,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64611,20 +64699,9 @@ window.OFFEGO_DAILY = {
    {
     "name": "001_261127_353_on_첫월급선물_T(금연)",
     "camp": "fb_OE_cbo_11(asc)",
-    "spend": 2975,
-    "ctr": 4.17,
-    "clicks": 5,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
-   },
-   {
-    "name": "261109_314_HH_느와르_위스키_삼촌블라인드(맛)",
-    "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 1722,
-    "ctr": 3.85,
-    "clicks": 1,
+    "spend": 8978,
+    "ctr": 1.93,
+    "clicks": 6,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64633,42 +64710,9 @@ window.OFFEGO_DAILY = {
    {
     "name": "260904_227_ypd_거지방_T(가성비)",
     "camp": "fb_OE_cbo_11(asc)",
-    "spend": 1396,
-    "ctr": 17.65,
-    "clicks": 8,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
-   },
-   {
-    "name": "001_261127_351_nsw_현관컷_AN(눈치)",
-    "camp": "fb_OE_cbo_11(asc)",
-    "spend": 1254,
-    "ctr": 18.92,
-    "clicks": 7,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
-   },
-   {
-    "name": "261202_333_on_편의점속쓰려_T(가성비)",
-    "camp": "fb_OE_cbo_17(01-08)",
-    "spend": 719,
-    "ctr": 0.0,
-    "clicks": 0,
-    "atc": 0,
-    "pur": 0,
-    "rev": 0,
-    "roas": 0.0
-   },
-   {
-    "name": "261006_253_HH_돈많아_A(가성비)",
-    "camp": "fb_OE_cbo_11(asc)",
-    "spend": 569,
-    "ctr": 0.0,
-    "clicks": 0,
+    "spend": 6892,
+    "ctr": 6.7,
+    "clicks": 14,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64677,7 +64721,95 @@ window.OFFEGO_DAILY = {
    {
     "name": "261202_348_HH_안경인생_AI",
     "camp": "fb_OE_cbo_17(01-08)",
-    "spend": 396,
+    "spend": 5196,
+    "ctr": 2.33,
+    "clicks": 15,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_129_qt_미쳐가는_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 5054,
+    "ctr": 3.51,
+    "clicks": 11,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261202_333_on_편의점속쓰려_T(가성비)",
+    "camp": "fb_OE_cbo_17(01-08)",
+    "spend": 4763,
+    "ctr": 4.38,
+    "clicks": 10,
+    "atc": 1,
+    "pur": 3,
+    "rev": 204600,
+    "roas": 42.96
+   },
+   {
+    "name": "261202_341_on_가난하든귀하든_T(가성비)",
+    "camp": "fb_OE_cbo_17(01-08)",
+    "spend": 4389,
+    "ctr": 5.33,
+    "clicks": 36,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_314_HH_느와르_위스키_삼촌블라인드(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 3896,
+    "ctr": 1.72,
+    "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261006_253_HH_돈많아_A(가성비)",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 3254,
+    "ctr": 10.96,
+    "clicks": 10,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "001_261127_351_nsw_현관컷_AN(눈치)",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 2584,
+    "ctr": 19.05,
+    "clicks": 12,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_139_on_불곰국도_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 2445,
+    "ctr": 2.38,
+    "clicks": 3,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261119_328_D_한모금에20분_T",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 1181,
     "ctr": 0.0,
     "clicks": 0,
     "atc": 0,
@@ -64686,11 +64818,33 @@ window.OFFEGO_DAILY = {
     "roas": 0.0
    },
    {
-    "name": "261202_341_on_가난하든귀하든_T(가성비)",
+    "name": "261202_354_ypd_인생삼등분_T(금연)",
     "camp": "fb_OE_cbo_17(01-08)",
-    "spend": 382,
-    "ctr": 21.05,
-    "clicks": 5,
+    "spend": 1119,
+    "ctr": 2.27,
+    "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_324_on_느와르_술텀블러_T",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 765,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_315_HH_느와르_진토닉_3초표정(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 481,
+    "ctr": 0.0,
+    "clicks": 0,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64699,7 +64853,29 @@ window.OFFEGO_DAILY = {
    {
     "name": "06_261127_356_nsw_인생삼등분_AN(금연)",
     "camp": "fb_OE_cbo_06(asc)",
-    "spend": 203,
+    "spend": 375,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "16_261201_334_HH_블라인드위스키_AI(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 207,
+    "ctr": 7.69,
+    "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "06_261127_355_on_현관컷_T(눈치)",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 137,
     "ctr": 0.0,
     "clicks": 0,
     "atc": 0,
@@ -64719,9 +64895,9 @@ window.OFFEGO_DAILY = {
     "roas": 0.0
    },
    {
-    "name": "261109_324_on_느와르_술텀블러_T",
+    "name": "16_261127_339_HH_연기반환담화_AI(공포)",
     "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 44,
+    "spend": 63,
     "ctr": 0.0,
     "clicks": 0,
     "atc": 0,
@@ -64730,11 +64906,285 @@ window.OFFEGO_DAILY = {
     "roas": 0.0
    },
    {
-    "name": "16_261201_334_HH_블라인드위스키_AI(맛)",
+    "name": "261109_319_pdz_느와르_술맛나는전담_T(맛)",
     "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 35,
-    "ctr": 16.67,
+    "spend": 20,
+    "ctr": 100.0,
     "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261120_310_nsw_느와르_큰손도움_AN",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 20,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_318_on_느와르_진토닉_알쓰2차_T(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 14,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261002_259_ypd_10시간자_T(금연_피로)",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 6,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   }
+  ],
+  "ages": [
+   {
+    "age": "18-24",
+    "atc": 3,
+    "pur": 1
+   },
+   {
+    "age": "25-34",
+    "atc": 26,
+    "pur": 10
+   },
+   {
+    "age": "35-44",
+    "atc": 21,
+    "pur": 7
+   },
+   {
+    "age": "45-54",
+    "atc": 10,
+    "pur": 6
+   },
+   {
+    "age": "55-64",
+    "atc": 7,
+    "pur": 4
+   },
+   {
+    "age": "65+",
+    "atc": 0,
+    "pur": 0
+   },
+   {
+    "age": "Unknown",
+    "atc": 0,
+    "pur": 0
+   }
+  ],
+  "c24": {
+   "sales": 4703500,
+   "orders": 61,
+   "qty": 253,
+   "aov": 77107,
+   "refund": 89600
+  },
+  "updated": "2026-12-08 08:00"
+ },
+ "2026-12-08": {
+  "meta": {
+   "spend": 360305,
+   "impr": 10107,
+   "reach": 7906,
+   "clicks": 389,
+   "ctr": 3.97,
+   "cpc": 899,
+   "atc": 12,
+   "ic": 10,
+   "reg": 11,
+   "lpv": 320,
+   "pur": 3,
+   "rev": 296700,
+   "roas": 0.82,
+   "cpa": 120102
+  },
+  "creatives": [
+   {
+    "name": "261109_313_D_느와르_위스키_음주측정_AI(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 77737,
+    "ctr": 4.73,
+    "clicks": 136,
+    "atc": 6,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261119_332_HH_편의점계산기_AI(가성비)",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 70739,
+    "ctr": 2.8,
+    "clicks": 52,
+    "atc": 2,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "069_261124_321_on_오프파는방법_T",
+    "camp": "fb_OE_abo_04",
+    "spend": 37539,
+    "ctr": 5.91,
+    "clicks": 96,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261104_305_ypd_폐업인듯_T(가성비)",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 9896,
+    "ctr": 7.58,
+    "clicks": 5,
+    "atc": 1,
+    "pur": 1,
+    "rev": 90600,
+    "roas": 9.16
+   },
+   {
+    "name": "260813_177_pdz_사무실피는_직장인_A",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 2131,
+    "ctr": 5.77,
+    "clicks": 3,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_129_qt_미쳐가는_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 1107,
+    "ctr": 5.56,
+    "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_167_on_그지경_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 909,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_178_pdz_딱이것만_할머니_A",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 857,
+    "ctr": 3.23,
+    "clicks": 1,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_314_HH_느와르_위스키_삼촌블라인드(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 842,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261106_323_on_느와르_신상기밀유출_T",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 692,
+    "ctr": 9.09,
+    "clicks": 1,
+    "atc": 1,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_125_nsw_셔틀기사_AN",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 616,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_316_pdz_느와르_진토닉_퇴근영수증_T(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 353,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_319_pdz_느와르_술맛나는전담_T(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 276,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_139_on_불곰국도_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 253,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261119_328_D_한모금에20분_T",
+    "camp": "fb_OE_cbo_06(asc)",
+    "spend": 235,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_on_미국팝콘공장Ⅱ_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 139,
+    "ctr": 0.0,
+    "clicks": 0,
     "atc": 0,
     "pur": 0,
     "rev": 0,
@@ -64743,7 +65193,62 @@ window.OFFEGO_DAILY = {
    {
     "name": "261109_315_HH_느와르_진토닉_3초표정(맛)",
     "camp": "fb_OE_cbo_16_느와르(asc)",
-    "spend": 23,
+    "spend": 117,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260813_169_pdz_유니콘_T",
+    "camp": "fb_OE_cbo_10_시간테스트(asc)",
+    "spend": 95,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_324_on_느와르_술텀블러_T",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 86,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261120_310_nsw_느와르_큰손도움_AN",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 46,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "260904_227_ypd_거지방_T(가성비)",
+    "camp": "fb_OE_cbo_11(asc)",
+    "spend": 33,
+    "ctr": 0.0,
+    "clicks": 0,
+    "atc": 0,
+    "pur": 0,
+    "rev": 0,
+    "roas": 0.0
+   },
+   {
+    "name": "261109_318_on_느와르_진토닉_알쓰2차_T(맛)",
+    "camp": "fb_OE_cbo_16_느와르(asc)",
+    "spend": 7,
     "ctr": 0.0,
     "clicks": 0,
     "atc": 0,
@@ -64760,22 +65265,22 @@ window.OFFEGO_DAILY = {
    },
    {
     "age": "25-34",
-    "atc": 0,
-    "pur": 0
+    "atc": 6,
+    "pur": 1
    },
    {
     "age": "35-44",
-    "atc": 2,
+    "atc": 3,
     "pur": 0
    },
    {
     "age": "45-54",
-    "atc": 1,
-    "pur": 1
+    "atc": 3,
+    "pur": 2
    },
    {
     "age": "55-64",
-    "atc": 1,
+    "atc": 0,
     "pur": 0
    },
    {
@@ -64785,13 +65290,13 @@ window.OFFEGO_DAILY = {
    }
   ],
   "c24": {
-   "sales": 321100,
+   "sales": 365400,
    "orders": 4,
-   "qty": 17,
-   "aov": 80275,
+   "qty": 20,
+   "aov": 91350,
    "refund": 0
   },
-  "updated": "2026-12-07 08:00"
+  "updated": "2026-12-08 08:00"
  }
 };
-window.OFFEGO_UPDATED = "2026-12-07 08:00";
+window.OFFEGO_UPDATED = "2026-12-08 08:00";
