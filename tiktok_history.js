@@ -94528,7 +94528,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 02:35",
+      "scraped_at": "2026-12-09 03:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94674,7 +94674,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 02:39",
+      "scraped_at": "2026-12-09 03:09",
       "summary": {
         "spend": 752360,
         "revenue": 480346,
@@ -95010,7 +95010,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 02:37",
+      "scraped_at": "2026-12-09 03:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95156,11 +95156,11 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 02:41",
+      "scraped_at": "2026-12-09 03:10",
       "summary": {
-        "spend": 43490,
-        "revenue": 12517,
-        "roas": 0.29
+        "spend": 48241,
+        "revenue": 14700,
+        "roas": 0.3
       },
       "campaigns": [
         {
@@ -95168,7 +95168,7 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 13356,
+          "spend": 14555,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -95183,11 +95183,11 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 12517,
-          "revenue": 12517,
-          "roas": 12517.0,
-          "cpc": 12517,
-          "ctr": 12.128,
+          "spend": 14700,
+          "revenue": 14700,
+          "roas": 14700.0,
+          "cpc": 14700,
+          "ctr": 10.327,
           "clicks": 1,
           "impressions": 1,
           "cpm": 5,
@@ -95198,7 +95198,7 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 17617,
+          "spend": 18986,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
