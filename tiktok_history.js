@@ -94528,7 +94528,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 06:35",
+      "scraped_at": "2026-12-09 07:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94674,7 +94674,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 06:39",
+      "scraped_at": "2026-12-09 07:39",
       "summary": {
         "spend": 752360,
         "revenue": 480346,
@@ -95010,7 +95010,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 06:37",
+      "scraped_at": "2026-12-09 07:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95156,11 +95156,11 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 05:41",
+      "scraped_at": "2026-12-09 07:41",
       "summary": {
-        "spend": 75539,
-        "revenue": 23895,
-        "roas": 0.32
+        "spend": 120905,
+        "revenue": 39797,
+        "roas": 0.33
       },
       "campaigns": [
         {
@@ -95168,7 +95168,7 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 24069,
+          "spend": 39492,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -95183,22 +95183,22 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 23895,
-          "revenue": 23895,
-          "roas": 23895.0,
-          "cpc": 23895,
-          "ctr": 6.353,
+          "spend": 39797,
+          "revenue": 39797,
+          "roas": 39797.0,
+          "cpc": 39797,
+          "ctr": 3.814,
           "clicks": 1,
           "impressions": 1,
-          "cpm": 3,
-          "conversions": 3
+          "cpm": 2,
+          "conversions": 2
         },
         {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 27575,
+          "spend": 41616,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
