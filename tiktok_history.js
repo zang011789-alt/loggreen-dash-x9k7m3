@@ -94728,7 +94728,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-08 15:35",
+      "scraped_at": "2026-12-08 17:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94874,7 +94874,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-08 15:38",
+      "scraped_at": "2026-12-08 17:09",
       "summary": {
         "spend": 400397,
         "revenue": 200004,
@@ -95274,7 +95274,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-08 15:37",
+      "scraped_at": "2026-12-08 17:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95420,13 +95420,58 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-08 15:11",
+      "scraped_at": "2026-12-08 17:11",
       "summary": {
-        "spend": 149238,
+        "spend": 149244,
         "revenue": 37532,
         "roas": 0.25
       },
       "campaigns": [
+        {
+          "name": "tk_kd_spc_051(25+구매30일_PA)",
+          "status": "active",
+          "budget": 200000,
+          "cpa": 2,
+          "spend": 2,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_050(25+구매30일_T)",
+          "status": "active",
+          "budget": 200000,
+          "cpa": 4,
+          "spend": 4,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_kd_spc_049(25+구매30일_G)",
+          "status": "active",
+          "budget": 200000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 0.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 0,
+          "conversions": 0
+        },
         {
           "name": "tk_kd_spc_048(25+구매30일)",
           "status": "paused",
