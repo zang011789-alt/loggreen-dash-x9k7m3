@@ -94528,7 +94528,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 16:35",
+      "scraped_at": "2026-12-09 18:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95122,7 +95122,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 16:36",
+      "scraped_at": "2026-12-09 18:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95268,19 +95268,19 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 16:11",
+      "scraped_at": "2026-12-09 18:11",
       "summary": {
-        "spend": 380825,
-        "revenue": 132347,
-        "roas": 0.35
+        "spend": 449852,
+        "revenue": 127411,
+        "roas": 0.28
       },
       "campaigns": [
         {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 116133,
-          "spend": 116133,
+          "cpa": 140230,
+          "spend": 140230,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -95294,12 +95294,12 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 126345,
-          "spend": 126345,
-          "revenue": 63173,
-          "roas": 63173.0,
-          "cpc": 1474,
-          "ctr": 1.474,
+          "cpa": 145224,
+          "spend": 145224,
+          "revenue": 72612,
+          "roas": 72612.0,
+          "cpc": 1282,
+          "ctr": 1.282,
           "clicks": 2,
           "impressions": 1,
           "cpm": 1,
@@ -95309,13 +95309,13 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 138347,
-          "spend": 138347,
-          "revenue": 69174,
-          "roas": 69174.0,
-          "cpc": 1544,
-          "ctr": 1.544,
-          "clicks": 2,
+          "cpa": 164398,
+          "spend": 164398,
+          "revenue": 54799,
+          "roas": 54799.0,
+          "cpc": 2222,
+          "ctr": 2.222,
+          "clicks": 3,
           "impressions": 2,
           "cpm": 2,
           "conversions": 2
