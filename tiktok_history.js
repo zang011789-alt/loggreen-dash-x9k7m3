@@ -94528,7 +94528,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 09:05",
+      "scraped_at": "2026-12-09 09:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94674,7 +94674,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 09:09",
+      "scraped_at": "2026-12-09 09:38",
       "summary": {
         "spend": 752360,
         "revenue": 446744,
@@ -95010,7 +95010,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-09 09:07",
+      "scraped_at": "2026-12-09 09:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -95156,10 +95156,10 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-09 09:11",
+      "scraped_at": "2026-12-09 09:40",
       "summary": {
-        "spend": 169980,
-        "revenue": 85999,
+        "spend": 182067,
+        "revenue": 92713,
         "roas": 0.51
       },
       "campaigns": [
@@ -95168,7 +95168,7 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 55301,
+          "spend": 59283,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -95183,11 +95183,11 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 57360,
-          "revenue": 28680,
-          "roas": 28680.0,
-          "cpc": 28680,
-          "ctr": 3.246,
+          "spend": 60142,
+          "revenue": 30071,
+          "roas": 30071.0,
+          "cpc": 30071,
+          "ctr": 3.096,
           "clicks": 2,
           "impressions": 2,
           "cpm": 3,
@@ -95198,11 +95198,11 @@ window.TIKTOK_HISTORY = {
           "status": "active",
           "budget": 1,
           "cpa": 0,
-          "spend": 57319,
-          "revenue": 57319,
-          "roas": 57319.0,
-          "cpc": 57319,
-          "ctr": 1.077,
+          "spend": 62642,
+          "revenue": 62642,
+          "roas": 62642.0,
+          "cpc": 62642,
+          "ctr": 0.986,
           "clicks": 1,
           "impressions": 1,
           "cpm": 2,
