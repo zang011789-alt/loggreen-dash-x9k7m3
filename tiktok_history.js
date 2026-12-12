@@ -93976,7 +93976,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-12 14:05",
+      "scraped_at": "2026-12-12 14:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94122,7 +94122,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-12 14:09",
+      "scraped_at": "2026-12-12 14:39",
       "summary": {
         "spend": 676411,
         "revenue": 676411,
@@ -94506,7 +94506,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-12 14:07",
+      "scraped_at": "2026-12-12 14:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94652,19 +94652,19 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-12 14:11",
+      "scraped_at": "2026-12-12 14:41",
       "summary": {
-        "spend": 285923,
-        "revenue": 97021,
-        "roas": 0.34
+        "spend": 297701,
+        "revenue": 198892,
+        "roas": 0.67
       },
       "campaigns": [
         {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 93668,
-          "spend": 93668,
+          "cpa": 98809,
+          "spend": 98809,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -94678,12 +94678,12 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 97021,
-          "spend": 97021,
-          "revenue": 97021,
-          "roas": 97021.0,
-          "cpc": 629,
-          "ctr": 0.629,
+          "cpa": 99095,
+          "spend": 99095,
+          "revenue": 99095,
+          "roas": 99095.0,
+          "cpc": 616,
+          "ctr": 0.616,
           "clicks": 1,
           "impressions": 1,
           "cpm": 1,
@@ -94693,16 +94693,16 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 95234,
-          "spend": 95234,
-          "revenue": 0,
-          "roas": 0.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 0,
-          "conversions": 0
+          "cpa": 99797,
+          "spend": 99797,
+          "revenue": 99797,
+          "roas": 99797.0,
+          "cpc": 2802,
+          "ctr": 2.802,
+          "clicks": 1,
+          "impressions": 1,
+          "cpm": 1,
+          "conversions": 1
         },
         {
           "name": "tk_kd_spc_048(25+구매30일)",
