@@ -93976,7 +93976,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-12 21:05",
+      "scraped_at": "2026-12-12 21:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94122,7 +94122,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-12 21:09",
+      "scraped_at": "2026-12-12 21:39",
       "summary": {
         "spend": 676411,
         "revenue": 676411,
@@ -94506,7 +94506,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-12 21:07",
+      "scraped_at": "2026-12-12 21:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -94652,10 +94652,10 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-12 21:11",
+      "scraped_at": "2026-12-12 21:41",
       "summary": {
-        "spend": 527283,
-        "revenue": 177943,
+        "spend": 544585,
+        "revenue": 184181,
         "roas": 0.34
       },
       "campaigns": [
@@ -94663,8 +94663,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 171398,
-          "spend": 171398,
+          "cpa": 176224,
+          "spend": 176224,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -94678,12 +94678,12 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 184185,
-          "spend": 184185,
-          "revenue": 92093,
-          "roas": 92093.0,
-          "cpc": 1148,
-          "ctr": 1.148,
+          "cpa": 190588,
+          "spend": 190588,
+          "revenue": 95294,
+          "roas": 95294.0,
+          "cpc": 1109,
+          "ctr": 1.109,
           "clicks": 2,
           "impressions": 1,
           "cpm": 1,
@@ -94693,12 +94693,12 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 171700,
-          "spend": 171700,
-          "revenue": 85850,
-          "roas": 85850.0,
-          "cpc": 2513,
-          "ctr": 2.513,
+          "cpa": 177773,
+          "spend": 177773,
+          "revenue": 88887,
+          "roas": 88887.0,
+          "cpc": 2427,
+          "ctr": 2.427,
           "clicks": 2,
           "impressions": 1,
           "cpm": 1,
