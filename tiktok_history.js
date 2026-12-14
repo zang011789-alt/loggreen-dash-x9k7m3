@@ -93313,7 +93313,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-15 06:35",
+      "scraped_at": "2026-12-15 08:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -93459,11 +93459,11 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-15 06:38",
+      "scraped_at": "2026-12-15 08:09",
       "summary": {
         "spend": 680482,
-        "revenue": 238350,
-        "roas": 0.35
+        "revenue": 479936,
+        "roas": 0.71
       },
       "campaigns": [
         {
@@ -93502,11 +93502,11 @@ window.TIKTOK_HISTORY = {
           "budget": 200000,
           "cpa": 241586,
           "spend": 241586,
-          "revenue": 0,
-          "roas": 0.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
+          "revenue": 241586,
+          "roas": 241586.0,
+          "cpc": 602,
+          "ctr": 0.602,
+          "clicks": 1,
           "impressions": 0,
           "cpm": 0,
           "conversions": 0
@@ -93795,7 +93795,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-15 06:36",
+      "scraped_at": "2026-12-15 08:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -93941,9 +93941,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-15 06:40",
+      "scraped_at": "2026-12-15 08:11",
       "summary": {
-        "spend": 92707,
+        "spend": 139102,
         "revenue": 0,
         "roas": 0.0
       },
@@ -93952,8 +93952,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 31831,
-          "spend": 31831,
+          "cpa": 46517,
+          "spend": 46517,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -93967,8 +93967,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 30804,
-          "spend": 30804,
+          "cpa": 43912,
+          "spend": 43912,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
@@ -93982,8 +93982,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 30072,
-          "spend": 30072,
+          "cpa": 48673,
+          "spend": 48673,
           "revenue": 0,
           "roas": 0.0,
           "cpc": 0,
