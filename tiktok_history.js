@@ -93099,7 +93099,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-16 02:05",
+      "scraped_at": "2026-12-16 03:06",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -93230,7 +93230,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-16 02:08",
+      "scraped_at": "2026-12-16 03:09",
       "summary": {
         "spend": 601428,
         "revenue": 200502,
@@ -93631,7 +93631,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-16 02:06",
+      "scraped_at": "2026-12-16 03:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -93762,9 +93762,9 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-16 02:10",
+      "scraped_at": "2026-12-16 03:11",
       "summary": {
-        "spend": 38032,
+        "spend": 52103,
         "revenue": 0,
         "roas": 0.0
       },
@@ -93773,8 +93773,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 12761,
-          "spend": 12761,
+          "cpa": 17633,
+          "spend": 17633,
           "revenue": 0,
           "roas": 502530.0,
           "cpc": 0,
@@ -93788,8 +93788,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 13302,
-          "spend": 13302,
+          "cpa": 17686,
+          "spend": 17686,
           "revenue": 0,
           "roas": 492530.0,
           "cpc": 0,
@@ -93803,8 +93803,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 11969,
-          "spend": 11969,
+          "cpa": 16784,
+          "spend": 16784,
           "revenue": 0,
           "roas": 482530.0,
           "cpc": 0,
@@ -93872,7 +93872,7 @@ window.TIKTOK_HISTORY = {
           "clicks": 0,
           "impressions": 479,
           "cpm": 0,
-          "conversions": 85778
+          "conversions": 114763
         },
         {
           "name": "tk_kd_spc_044(034동일)",
