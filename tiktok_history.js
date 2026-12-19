@@ -92159,7 +92159,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-20 01:06",
+      "scraped_at": "2026-12-20 01:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
