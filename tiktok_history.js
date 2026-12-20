@@ -92159,7 +92159,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-20 22:05",
+      "scraped_at": "2026-12-20 23:06",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92305,7 +92305,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-20 21:39",
+      "scraped_at": "2026-12-20 23:09",
       "summary": {
         "spend": 862662,
         "revenue": 220420,
@@ -92641,7 +92641,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-20 21:38",
+      "scraped_at": "2026-12-20 23:08",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92787,20 +92787,20 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-20 21:41",
+      "scraped_at": "2026-12-20 23:11",
       "summary": {
-        "spend": 735384,
-        "revenue": 381559,
-        "roas": 0.52
+        "spend": 786961,
+        "revenue": 400759,
+        "roas": 0.51
       },
       "campaigns": [
         {
           "name": "tk_kd_spc_052(25+구매30일_혼합)",
           "status": "active",
           "budget": 200000,
-          "cpa": 203070,
-          "spend": 203070,
-          "revenue": 203070,
+          "cpa": 206721,
+          "spend": 206721,
+          "revenue": 206721,
           "roas": 512530.0,
           "cpc": 0,
           "ctr": 0.0,
@@ -92813,13 +92813,13 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
           "status": "active",
           "budget": 200000,
-          "cpa": 176206,
-          "spend": 176206,
+          "cpa": 192217,
+          "spend": 192217,
           "revenue": 0,
           "roas": 502530.0,
           "cpc": 0,
           "ctr": 0.0,
-          "clicks": 178489,
+          "clicks": 194038,
           "impressions": 492530,
           "cpm": 0,
           "conversions": 200000
@@ -92828,9 +92828,9 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_050(25+구매30일_T)",
           "status": "active",
           "budget": 200000,
-          "cpa": 178489,
-          "spend": 178489,
-          "revenue": 178489,
+          "cpa": 194038,
+          "spend": 194038,
+          "revenue": 194038,
           "roas": 492530.0,
           "cpc": 0,
           "ctr": 0.0,
@@ -92843,8 +92843,8 @@ window.TIKTOK_HISTORY = {
           "name": "tk_kd_spc_049(25+구매30일_G)",
           "status": "active",
           "budget": 200000,
-          "cpa": 177619,
-          "spend": 177619,
+          "cpa": 193985,
+          "spend": 193985,
           "revenue": 0,
           "roas": 482530.0,
           "cpc": 0,
@@ -92912,7 +92912,7 @@ window.TIKTOK_HISTORY = {
           "clicks": 0,
           "impressions": 480,
           "cpm": 0,
-          "conversions": 1511421
+          "conversions": 1634774
         },
         {
           "name": "tk_kd_spc_044(034동일)",
