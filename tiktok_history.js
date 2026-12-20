@@ -91895,7 +91895,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-21 07:05",
+      "scraped_at": "2026-12-21 08:06",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92041,7 +92041,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-21 06:39",
+      "scraped_at": "2026-12-21 08:09",
       "summary": {
         "spend": 808358,
         "revenue": 407297,
@@ -92377,7 +92377,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-21 06:38",
+      "scraped_at": "2026-12-21 08:08",
       "summary": {
         "spend": 0,
         "revenue": 0,
