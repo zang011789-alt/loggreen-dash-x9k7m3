@@ -91895,7 +91895,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-21 15:06",
+      "scraped_at": "2026-12-21 15:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92041,7 +92041,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-21 15:09",
+      "scraped_at": "2026-12-21 15:39",
       "summary": {
         "spend": 808358,
         "revenue": 607720,
@@ -92050,7 +92050,7 @@ window.TIKTOK_HISTORY = {
       "campaigns": [
         {
           "name": "tk_kd_spc_052(25+구매30일_혼합)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
           "cpa": 207011,
           "spend": 207011,
@@ -92065,7 +92065,7 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
           "cpa": 200638,
           "spend": 200638,
@@ -92080,7 +92080,7 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_kd_spc_050(25+구매30일_T)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
           "cpa": 200286,
           "spend": 200286,
@@ -92095,7 +92095,7 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_kd_spc_049(25+구매30일_G)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
           "cpa": 200423,
           "spend": 200423,
@@ -92409,7 +92409,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-21 15:08",
+      "scraped_at": "2026-12-21 15:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92555,19 +92555,19 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-21 15:11",
+      "scraped_at": "2026-12-21 15:41",
       "summary": {
-        "spend": 418479,
-        "revenue": 109138,
+        "spend": 440427,
+        "revenue": 115917,
         "roas": 0.26
       },
       "campaigns": [
         {
           "name": "tk_kd_spc_052(25+구매30일_혼합)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
-          "cpa": 100518,
-          "spend": 100518,
+          "cpa": 106534,
+          "spend": 106534,
           "revenue": 0,
           "roas": 512530.0,
           "cpc": 0,
@@ -92579,10 +92579,10 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_kd_spc_051(25+구매30일_PA)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
-          "cpa": 101330,
-          "spend": 101330,
+          "cpa": 105768,
+          "spend": 105768,
           "revenue": 0,
           "roas": 502530.0,
           "cpc": 0,
@@ -92594,26 +92594,26 @@ window.TIKTOK_HISTORY = {
         },
         {
           "name": "tk_kd_spc_050(25+구매30일_T)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
-          "cpa": 107493,
-          "spend": 107493,
+          "cpa": 112208,
+          "spend": 112208,
           "revenue": 0,
           "roas": 492530.0,
           "cpc": 0,
           "ctr": 0.0,
-          "clicks": 109138,
+          "clicks": 115917,
           "impressions": 482530,
           "cpm": 0,
           "conversions": 0
         },
         {
           "name": "tk_kd_spc_049(25+구매30일_G)",
-          "status": "active",
+          "status": "paused",
           "budget": 200000,
-          "cpa": 109138,
-          "spend": 109138,
-          "revenue": 109138,
+          "cpa": 115917,
+          "spend": 115917,
+          "revenue": 115917,
           "roas": 482530.0,
           "cpc": 0,
           "ctr": 0.0,
@@ -92680,7 +92680,7 @@ window.TIKTOK_HISTORY = {
           "clicks": 0,
           "impressions": 480,
           "cpm": 0,
-          "conversions": 892296
+          "conversions": 929399
         },
         {
           "name": "tk_kd_spc_044(034동일)",
