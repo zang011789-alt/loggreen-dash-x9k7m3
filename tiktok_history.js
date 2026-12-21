@@ -91663,7 +91663,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-22 04:35",
+      "scraped_at": "2026-12-22 05:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -91794,7 +91794,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-22 04:39",
+      "scraped_at": "2026-12-22 05:39",
       "summary": {
         "spend": 443034,
         "revenue": 116762,
@@ -92115,7 +92115,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-22 04:37",
+      "scraped_at": "2026-12-22 05:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -92246,7 +92246,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-22 02:40",
+      "scraped_at": "2026-12-22 05:41",
       "summary": {
         "spend": 0,
         "revenue": 0,
