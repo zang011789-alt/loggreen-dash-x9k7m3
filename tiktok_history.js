@@ -91663,7 +91663,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-22 14:35",
+      "scraped_at": "2026-12-22 15:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
