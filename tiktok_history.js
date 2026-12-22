@@ -92278,7 +92278,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-22 17:43",
+      "scraped_at": "2026-12-22 18:14",
       "summary": {
         "spend": 0,
         "revenue": 0,
