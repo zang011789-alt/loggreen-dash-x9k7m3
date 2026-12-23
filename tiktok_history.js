@@ -91203,7 +91203,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-24 03:35",
+      "scraped_at": "2026-12-24 05:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -91334,7 +91334,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-24 03:38",
+      "scraped_at": "2026-12-24 05:09",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -91467,17 +91467,138 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-24": {
     "outcoma": {
-      "scraped_at": "2026-12-24T04:30:06",
+      "scraped_at": "2026-12-24 05:04",
       "summary": {
         "spend": 0,
         "revenue": 0,
         "roas": 0
       },
-      "campaigns": [],
+      "campaigns": [
+        {
+          "name": "tk_do_spc_311(틱톡)",
+          "status": "paused",
+          "budget": 500000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 310.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 309,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_310",
+          "status": "paused",
+          "budget": 600000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 309.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 308,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_309",
+          "status": "paused",
+          "budget": 700000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 308.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 307,
+          "cpm": 0,
+          "conversions": 700000
+        },
+        {
+          "name": "tk_do_spc_308",
+          "status": "paused",
+          "budget": 850000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 307.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 306,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_307",
+          "status": "paused",
+          "budget": 700000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 306.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 305,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_306",
+          "status": "paused",
+          "budget": 600000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 305.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 304,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_305",
+          "status": "paused",
+          "budget": 950000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 304.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 11,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_304",
+          "status": "paused",
+          "budget": 1000000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 11.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 3,
+          "conversions": 0
+        }
+      ],
       "ads": []
     },
     "offego": {
-      "scraped_at": "2026-12-24 03:36",
+      "scraped_at": "2026-12-24 05:07",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -91608,7 +91729,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-24 03:40",
+      "scraped_at": "2026-12-24 05:11",
       "summary": {
         "spend": 0,
         "revenue": 0,
