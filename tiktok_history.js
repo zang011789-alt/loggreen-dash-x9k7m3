@@ -91181,7 +91181,7 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-22": {
     "outcoma": {
-      "scraped_at": "2026-12-23T17:30:05",
+      "scraped_at": "2026-12-23T18:00:05",
       "summary": {
         "spend": 1199296,
         "revenue": 1889244,
@@ -91681,7 +91681,7 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-23": {
     "outcoma": {
-      "scraped_at": "2026-12-23T17:30:08",
+      "scraped_at": "2026-12-23T18:00:09",
       "summary": {
         "spend": 10338,
         "revenue": 0,
