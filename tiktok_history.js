@@ -91181,11 +91181,11 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-22": {
     "outcoma": {
-      "scraped_at": "2026-12-23T12:30:04",
+      "scraped_at": "2026-12-23T13:00:04",
       "summary": {
         "spend": 1199296,
-        "revenue": 1783649,
-        "roas": 1.49
+        "revenue": 1889244,
+        "roas": 1.58
       },
       "campaigns": [
         {
@@ -91208,17 +91208,17 @@ window.TIKTOK_HISTORY = {
           "name": "tk_do_spc_311(틱톡)",
           "status": "active",
           "budget": 0,
-          "cpa": 50067,
+          "cpa": 45061,
           "spend": 450610,
-          "revenue": 922891,
-          "roas": 2.05,
+          "revenue": 1028486,
+          "roas": 2.28,
           "cpc": 751,
           "ctr": 3.64,
           "clicks": 600,
           "impressions": 16499,
           "cpm": 27311,
-          "conversions": 9,
-          "cvr": 1.5
+          "conversions": 10,
+          "cvr": 1.67
         }
       ],
       "ads": [
@@ -91338,17 +91338,17 @@ window.TIKTOK_HISTORY = {
           "name": "261026 디오스톡 - 1인2박스제한_T_최종_UVtbO4R7.mp4_311_261029_ypd_1인2박스제한_T",
           "campaign": "tk_do_spc_311(틱톡)",
           "status": "active",
-          "cpa": 47140,
+          "cpa": 41247,
           "spend": 329982,
-          "revenue": 673163,
-          "roas": 2.04,
+          "revenue": 778758,
+          "roas": 2.36,
           "cpc": 808,
           "ctr": 3.95,
           "clicks": 408,
           "impressions": 10339,
           "cpm": 31916,
-          "conversions": 7,
-          "cvr": 1.72
+          "conversions": 8,
+          "cvr": 1.96
         },
         {
           "name": "261109 디오스톡 - 이엘_쌍꺼풀실종_T_최종_SwX1mDRy.mp4_311_261110_685_ypd_이엘_쌍꺼풀실종_T",
@@ -91681,7 +91681,7 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-23": {
     "outcoma": {
-      "scraped_at": "2026-12-23T12:30:07",
+      "scraped_at": "2026-12-23T13:00:08",
       "summary": {
         "spend": 10338,
         "revenue": 0,
