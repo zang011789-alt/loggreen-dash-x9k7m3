@@ -90999,7 +90999,7 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-23": {
     "outcoma": {
-      "scraped_at": "2026-12-24T11:30:04",
+      "scraped_at": "2026-12-24T12:00:04",
       "summary": {
         "spend": 10338,
         "revenue": 0,
@@ -91459,6 +91459,139 @@ window.TIKTOK_HISTORY = {
           "clicks": 0,
           "impressions": 0,
           "cpm": 0,
+          "conversions": 0
+        }
+      ],
+      "ads": []
+    }
+  },
+  "2026-12-24": {
+    "outcoma": {
+      "scraped_at": "2026-12-24 12:03",
+      "summary": {
+        "spend": 0,
+        "revenue": 0,
+        "roas": 0
+      },
+      "campaigns": [
+        {
+          "name": "tk_do_spc_311(틱톡)",
+          "status": "paused",
+          "budget": 500000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 310.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 309,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_310",
+          "status": "paused",
+          "budget": 600000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 309.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 308,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_309",
+          "status": "paused",
+          "budget": 700000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 308.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 307,
+          "cpm": 0,
+          "conversions": 700000
+        },
+        {
+          "name": "tk_do_spc_308",
+          "status": "paused",
+          "budget": 850000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 307.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 306,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_307",
+          "status": "paused",
+          "budget": 700000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 306.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 305,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_306",
+          "status": "paused",
+          "budget": 600000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 305.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 304,
+          "cpm": 0,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_305",
+          "status": "paused",
+          "budget": 950000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 304.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 11,
+          "conversions": 0
+        },
+        {
+          "name": "tk_do_spc_304",
+          "status": "paused",
+          "budget": 1000000,
+          "cpa": 0,
+          "spend": 0,
+          "revenue": 0,
+          "roas": 11.0,
+          "cpc": 0,
+          "ctr": 0.0,
+          "clicks": 0,
+          "impressions": 0,
+          "cpm": 3,
           "conversions": 0
         }
       ],
