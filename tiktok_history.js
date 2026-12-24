@@ -91203,7 +91203,7 @@ window.TIKTOK_HISTORY = {
       ]
     },
     "offego": {
-      "scraped_at": "2026-12-24 13:35",
+      "scraped_at": "2026-12-24 15:05",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -91334,7 +91334,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-24 13:38",
+      "scraped_at": "2026-12-24 15:09",
       "summary": {
         "spend": 0,
         "revenue": 0,
