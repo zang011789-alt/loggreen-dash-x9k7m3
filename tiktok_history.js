@@ -90553,7 +90553,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "offego": {
-      "scraped_at": "2026-12-26 02:07",
+      "scraped_at": "2026-12-26 02:37",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -90699,7 +90699,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-26 02:11",
+      "scraped_at": "2026-12-26 02:41",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -90839,154 +90839,6 @@ window.TIKTOK_HISTORY = {
           "clicks": 0,
           "impressions": 0,
           "cpm": 0,
-          "conversions": 0
-        }
-      ],
-      "ads": []
-    }
-  },
-  "2026-12-25": {
-    "outcoma": {
-      "scraped_at": "2026-12-26 02:31",
-      "summary": {
-        "spend": 0,
-        "revenue": 0,
-        "roas": 0
-      },
-      "campaigns": [
-        {
-          "name": "tk_do_spc_311(틱톡)",
-          "status": "paused",
-          "budget": 500000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 310.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 309,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_310",
-          "status": "paused",
-          "budget": 600000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 309.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 308,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_309",
-          "status": "paused",
-          "budget": 700000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 308.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 307,
-          "cpm": 0,
-          "conversions": 700000
-        },
-        {
-          "name": "tk_do_spc_308",
-          "status": "paused",
-          "budget": 850000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 307.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 306,
-          "cpm": 0,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_307",
-          "status": "paused",
-          "budget": 700000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 306.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 305,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_306",
-          "status": "paused",
-          "budget": 600000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 305.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 304,
-          "cpm": 0,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_305",
-          "status": "paused",
-          "budget": 950000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 304.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 303,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_304",
-          "status": "paused",
-          "budget": 1000000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 303.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 11,
-          "cpm": 0,
-          "conversions": 0
-        },
-        {
-          "name": "tk_do_spc_303",
-          "status": "paused",
-          "budget": 300000,
-          "cpa": 0,
-          "spend": 0,
-          "revenue": 0,
-          "roas": 11.0,
-          "cpc": 0,
-          "ctr": 0.0,
-          "clicks": 0,
-          "impressions": 0,
-          "cpm": 3,
           "conversions": 0
         }
       ],
