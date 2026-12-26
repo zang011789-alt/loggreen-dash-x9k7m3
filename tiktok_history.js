@@ -90847,7 +90847,7 @@ window.TIKTOK_HISTORY = {
   },
   "2026-12-25": {
     "outcoma": {
-      "scraped_at": "2026-12-26 14:02",
+      "scraped_at": "2026-12-26 14:32",
       "summary": {
         "spend": 0,
         "revenue": 0,
