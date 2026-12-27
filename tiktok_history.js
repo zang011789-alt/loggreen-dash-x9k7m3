@@ -90029,7 +90029,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "offego": {
-      "scraped_at": "2026-12-28 05:06",
+      "scraped_at": "2026-12-28 05:36",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -90052,6 +90052,16 @@ window.TIKTOK_HISTORY = {
   "2026-12-27": {
     "outcoma": {
       "scraped_at": "2026-12-28 05:32",
+      "summary": {
+        "spend": 0,
+        "revenue": 0,
+        "roas": 0
+      },
+      "campaigns": [],
+      "ads": []
+    },
+    "offego": {
+      "scraped_at": "2026-12-28 05:35",
       "summary": {
         "spend": 0,
         "revenue": 0,
