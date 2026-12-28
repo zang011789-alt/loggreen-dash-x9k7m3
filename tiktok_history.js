@@ -90029,7 +90029,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "offego": {
-      "scraped_at": "2026-12-28 09:36",
+      "scraped_at": "2026-12-28 10:06",
       "summary": {
         "spend": 0,
         "revenue": 0,
@@ -90039,19 +90039,7 @@ window.TIKTOK_HISTORY = {
       "ads": []
     },
     "ridermune": {
-      "scraped_at": "2026-12-28 09:39",
-      "summary": {
-        "spend": 0,
-        "revenue": 0,
-        "roas": 0
-      },
-      "campaigns": [],
-      "ads": []
-    }
-  },
-  "2026-12-27": {
-    "outcoma": {
-      "scraped_at": "2026-12-28 10:01",
+      "scraped_at": "2026-12-28 10:10",
       "summary": {
         "spend": 0,
         "revenue": 0,
